@@ -25,7 +25,7 @@
 | Repository | Description | Key Highlights |
 | :--- | :--- | :--- |
 | **[`tempo`](https://github.com/Harshit-Ghotiya/tempo)** | **On-Device Multimodal Stress & Affect Estimation** (`v0.8.5`) | 100% client-side MediaPipe Wasm perception (478 landmarks, 52 blendshapes, pose), Median/MAD calibration, 3-ROI POS rPPG, LOPO dual-baseline Ridge/Softmax validation (`49/49` tests) |
-| **[`vaultpos`](https://github.com/Harshit-Ghotiya/vaultpos)** | **Offline-First AES-256-GCM Encrypted Point-of-Sale** | Built & deployed for a relative's commercial business (**₹10L+ in live transactions in under a month**); PBKDF2-SHA256 + AES-256-GCM vault, quarantine recovery, dynamic UPI QR & 80mm thermal receipts (`18 Node + 10 Python` tests) |
+| **[`vaultpos`](https://github.com/Harshit-Ghotiya/vaultpos)** | **Offline-First Encrypted Point-of-Sale & Session Manager** (`v0.4.3`) | Live commercial deployment (**₹10L+ in counter transactions in under a month**); AES-256-GCM + idempotent WAL, read-only quarantine, Owner/Cashier RBAC, daily GST invoicing, 62m timers, 15%/10% return loyalty, dynamic UPI QR & offline `.xlsx` reports (`31 Node + 16 Python` tests) |
 
 ---
 
